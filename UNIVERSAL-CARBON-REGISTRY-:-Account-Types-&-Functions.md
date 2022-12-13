@@ -19,7 +19,7 @@ _____
 
 ![](https://miro.medium.com/max/4800/1*i15sjDULOVB6fjhvAiTtdA.webp)
 ____
-# If unfamiliar with blockchain technology, kindly do no engage in the Burn and Token function on the UCR dashboard.
+### If unfamiliar with blockchain technology, kindly do no engage in the Burn and Token function on the UCR dashboard._
 
 ### Tips
 
