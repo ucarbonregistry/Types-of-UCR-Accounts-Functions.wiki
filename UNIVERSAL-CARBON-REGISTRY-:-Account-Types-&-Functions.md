@@ -1,12 +1,12 @@
 # Types of UCR Accounts & Functions
 ________
-## UCR Seller Account: A free seller account is the main account to mint and generate carbon credits from project activities. The seller account is designed to be operated by project owners and their aggregators. This type of account has many additional features, as opposed to other UCR accounts within the ecosystem, with features related to uploading project information, audit reports, documentation etc, to enable project developers/owners and their authorized consultants, to register and generate carbon credits under the UCR CoU program.
+### UCR Seller Account: A free seller account is the main account to mint and generate carbon credits from project activities. The seller account is designed to be operated by project owners and their aggregators. This type of account has many additional features, as opposed to other UCR accounts within the ecosystem, with features related to uploading project information, audit reports, documentation etc, to enable project developers/owners and their authorized consultants, to register and generate carbon credits under the UCR CoU program.
 
 The UCR Seller Account is also capable of listing credits on the CTX platform (specific to trading with CTX approved buyers) or transferring credits to buyers who have contacted the seller directly to enable a trade without going onto a third-party exchanges (OTC trading) or directly retiring credits on behalf of customers/clients. In adherence to the global voluntary carbon market principles, any trading from the UCR seller account means that the parties involved are primary traders of credits. The flow of carbon credits is always outward post issuance of credits by UCR into the seller account.
 _____________
 ![](https://miro.medium.com/max/640/1*y-i9vQAbxCo5lZhngry67g.webp)
 ______
-## UCR Buyer Account: A free buyer account is the main account to complete inter registry transfers, setup holding accounts for blockchain plays and retire carbon credits. The buyer account is designed to be operated by secondary market traders and buyers. This type of account has limited features, as opposed to UCR seller accounts within the ecosystem, with features related to secondary trading of carbon credits.
+### UCR Buyer Account: A free buyer account is the main account to complete inter registry transfers, setup holding accounts for blockchain plays and retire carbon credits. The buyer account is designed to be operated by secondary market traders and buyers. This type of account has limited features, as opposed to UCR seller accounts within the ecosystem, with features related to secondary trading of carbon credits.
 
 Having credits in the buyer account means that the account holder has either engaged in OTC trades with primary sellers or has purchased credits from a linked UCR exchange.
 
@@ -21,7 +21,7 @@ _____
 ____
 # If unfamiliar with blockchain technology, kindly do no engage in the Burn and Token function on the UCR dashboard.
 
-## Tips
+### Tips
 
 Carbon credits are not perishable environmental attributes or commodities or instruments. They are digital certificates (not to be confused with RECs or Ecerts), showcasing the reduction, avoidance or abatement of carbon dioxide in units of 1 tonne and come with inbuilt metadata that can be extracted from its digital signature which can assist in tracing its origin, vintage, project type etc. Each credit is unique and traceable within the registry.
 
